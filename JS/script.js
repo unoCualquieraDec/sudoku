@@ -1,5 +1,5 @@
 'use strict';
-
+// Ruben 
 const tablero = document.getElementById('tablero');
 const numeros = document.getElementById('numeros');
 let celdaSeleccionada = null;
