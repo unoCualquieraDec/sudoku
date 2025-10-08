@@ -6,7 +6,7 @@ body {
   align-items: center;
   margin-top: 30px;
 }
-
+/*Ruben mis 300 euros perro*/
 #tablero {
   display: grid;
   grid-template-columns: repeat(9, 50px);
